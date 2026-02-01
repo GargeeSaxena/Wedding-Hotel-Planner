@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { DndContext, DragOverlay, closestCorners, useDroppable } from '@hello-pangea/dnd';
+import { DndContext, DragOverlay, closestCorners, useDroppable } from '@dnd-kit/core';
 import { loadData, saveData } from './utils/dataManager';
 import RoomCard from './components/RoomCard';
 import RoomEditModal from './components/RoomEditModal';

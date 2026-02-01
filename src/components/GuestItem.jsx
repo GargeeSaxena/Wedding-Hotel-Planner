@@ -1,5 +1,5 @@
 import React from 'react';
-import { useDraggable } from '@hello-pangea/dnd';
+import { useDraggable } from '@dnd-kit/core';
 import { User, GripVertical } from 'lucide-react';
 
 const GuestItem = ({ guest }) => {

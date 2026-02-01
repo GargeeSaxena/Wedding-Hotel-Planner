@@ -1,5 +1,5 @@
 import React from 'react';
-import { useDroppable } from '@hello-pangea/dnd';
+import { useDroppable } from '@dnd-kit/core';
 import { Users, BedDouble, Settings2 } from 'lucide-react';
 import { getRoomStatus } from '../utils/dataManager';
 import clsx from 'clsx';

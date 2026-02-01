@@ -84,7 +84,7 @@ A simple **mobile-friendly app** to plan where your wedding guests stay across t
 ## Tech used
 
 - **React** + **Vite** for the app
-- **@hello-pangea/dnd** for drag and drop
+- **@dnd-kit/core** for drag and drop
 - **Tailwind CSS** for styling
 - **localStorage** for saving data on your device
 
